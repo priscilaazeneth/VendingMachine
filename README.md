@@ -31,11 +31,6 @@ if (12 > x > 5) {
 4. Write a boolean expression that correctly checks if `x` is between 5 and 12.\
    _Hint:_ you'll need to combine two comparisons!
 
-> [!TIP]
->
-> Notice how the code gets harder to read the deeper we nest our conditionals?
-> We'll learn a better way to organize our code soon!
-
 ## Read the provided code
 
 Refer to the code in `index.js` to answer the following questions.
@@ -60,6 +55,11 @@ values. One example is asking the user to input a number within a certain range.
    evaluate to `true`?
 10. How do we check if the user's selection is within the desired range?
 
+> [!TIP]
+>
+> Notice how the code gets harder to read the deeper we nest our conditionals?
+> We'll learn a better way to organize our code soon!
+
 ## Complete the vending machine
 
 Conditionals can be **nested**, which means that we can write a conditional
@@ -73,4 +73,3 @@ is to assign different values to variables.
 12. Prompt the user for a quantity between 1 and 10. Validate their input!
 13. If the user input passes all guard cases, show a message that includes
     their username, the quantity and name of their selection, and the total cost.
-
